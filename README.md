@@ -1,43 +1,25 @@
 ## Hei, jeg er Kim 👋
 
-Karriereskifter: over ti år med drift og ledelse i restaurantbransjen, nå
-utvikler. Jeg bygger alt med AI som utviklingspartner (Claude Code), og har
-lært at det bare fungerer med skikkelig kvalitetskontroll rundt: automatisert
-verifisering, deterministiske sjekker og systemer som tåler daglig drift.
+Karriereskifter: over ti år med å drive egne serveringssteder, i dag kjøkkensjef, og nå utvikler. Jeg bygger med AI som utviklingspartner, og har lært at det bare fungerer når det står skikkelig kvalitetskontroll rundt: automatiske sjekker, tester og systemer som tåler å stå i daglig drift.
 
-### Ting jeg har bygget
+Her er noen av tingene jeg har bygget. De to første kan du åpne og kjøre selv.
 
-**[jobbsok-platform](https://github.com/Northorium/jobbsok-platform)** —
-personlig jobbsøk-plattform. Automatisk feed fra NAV/Arbeidsplassen filtrert
-på yrkestaksonomi, Kanban for søknadsløpet, og en Claude-drevet
-søknadsgenerator med harde anti-mal-regler. Next.js 16, React 19, TypeScript,
-Upstash Redis. *(Offentlig — koden kan leses, og appen har en klikkbar demo.)*
+### Kan leses og kjøres
 
-**Bookingsystem for Essa på Ljan** *(privat — ekte forretningsdata)* —
-bygget for restauranten der jeg er kjøkkensjef, i daglig produksjonsbruk.
-Selskaps- og cateringhenvendelser falt mellom Gmail, kalender og regneark;
-nå har hver booking en tydelig status fra forespørsel til gjennomført.
-Sjekker ledighet mot Google Calendar, holder styr på kontrakter og forskudd,
-og foreslår kundesvar med Claude API i restaurantens egen tone. Next.js,
-Google Sheets/Calendar som datalag, Apps Script for daglig morgenrapport.
+**[mcp-booking-bridge](https://github.com/Northorium/mcp-booking-bridge)** *(offentlig)* lar en restaurant styre bordbestillingene sine ved å snakke med en assistent på telefonen, i stedet for å klikke seg gjennom et bookingprogram. Du spør «har vi plass til seks på fredag?» eller sier «legg inn Per klokka sju». Det interessante ligger i sikkerheten: assistenten kan se og legge inn bestillinger, men aldri slette, den gjør aldri en endring uten et tydelig ja først, og den nekter å handle på skjulte instruksjoner den måtte komme over i tekst. En liten MCP-server i Next.js, med en mock så den kjører rett ut av boksen.
 
-**Deploy-pipeline for gamblino.com** *(privat)* — behandler et live
-WordPress-nettsted som ekte programvare: versjonert kode, sjekksumbasert
-deploy av bare det som er endret, automatisk invalidering av fire cachelag,
-og Playwright-skjermbilder på tre skjermstørrelser etter hver deploy for å
-fange visuelle regresjoner. Python, WP-CLI, SSH.
+**[jobbsok-platform](https://github.com/Northorium/jobbsok-platform)** *(offentlig)* er en personlig jobbsøk-plattform. Automatisk feed fra NAV/Arbeidsplassen filtrert på yrkestaksonomi, Kanban for søknadsløpet, og en Claude-drevet søknadsgenerator med harde anti-mal-regler. Next.js 16, TypeScript, og en klikkbar demo på forsiden.
 
-**Eget rammeverk for AI-drevet utvikling** *(privat)* — skill-pack for
-Claude Code med en fast loop (krav → PRD → issues → TDD → review), der
-kvalitetsgaten er en deterministisk exit-kode, ikke en modell som sier «ser
-bra ut». Inkluderer commit-hook som nekter commits uten godkjent sjekk for
-akkurat den SHA-en, og en læringsloop i SQLite. Bash, Python (kun stdlib).
+### I daglig drift (privat kode)
+
+**Bookingsystem for Essa på Ljan** er bygget for restauranten der jeg er kjøkkensjef, og er i daglig produksjonsbruk. Selskaps- og cateringhenvendelser falt tidligere mellom Gmail, kalender og regneark. Nå har hver booking en tydelig status fra første forespørsel til gjennomført besøk, systemet sjekker ledighet mot Google Calendar, og foreslår kundesvar i restaurantens egen tone.
+
+**Deploy-pipeline for gamblino.com** behandler et live WordPress-nettsted som ekte programvare: versjonert kode, utrulling av bare det som faktisk er endret, og automatiske skjermbilder på tre skjermstørrelser etter hver deploy for å fange feil før de treffer besøkende.
+
+**Eget rammeverk for AI-drevet utvikling** er en skill-pack for Claude Code med en fast arbeidsflyt fra idé til ferdig kode, der kvalitetsgaten er en maskinell sjekk og ikke en modell som sier «ser bra ut». Den nekter å slippe gjennom en commit uten en godkjent sjekk for akkurat den versjonen.
 
 ### Slik jobber jeg
 
-Jeg kommer fra en bransje der ting må fungere i praksis hver eneste dag.
-Det preger måten jeg bygger på: små systemer som løser et konkret problem,
-satt i produksjon tidlig, med automatiske sjekker som gjør at jeg tør å
-endre dem. AI gjør meg rask; verifiseringen gjør at det holder.
+Jeg kommer fra en bransje der ting må fungere i praksis hver eneste dag. Det preger måten jeg bygger på: små systemer som løser et konkret problem, satt i produksjon tidlig, med automatiske sjekker som gjør at jeg tør å endre dem. AI gjør meg rask, verifiseringen gjør at det holder.
 
 📫 kim.andre.kristensen@gmail.com
