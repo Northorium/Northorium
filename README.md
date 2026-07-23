@@ -2,11 +2,13 @@
 
 Karriereskifter: over ti år med å drive egne serveringssteder, i dag kjøkkensjef, og nå utvikler. Jeg bygger med AI som utviklingspartner, og har lært at det bare fungerer når det står skikkelig kvalitetskontroll rundt: automatiske sjekker, tester og systemer som tåler å stå i daglig drift.
 
-Her er noen av tingene jeg har bygget. De to første kan du åpne og kjøre selv.
+Her er noen av tingene jeg har bygget. De tre første kan du åpne og kjøre selv.
 
 ### Kan leses og kjøres
 
 **[mcp-booking-bridge](https://github.com/Northorium/mcp-booking-bridge)** *(offentlig)* lar en restaurant styre bordbestillingene sine ved å snakke med en assistent på telefonen, i stedet for å klikke seg gjennom et bookingprogram. Du spør «har vi plass til seks på fredag?» eller sier «legg inn Per klokka sju». Det interessante ligger i sikkerheten: assistenten kan se og legge inn bestillinger, men aldri slette, den gjør aldri en endring uten et tydelig ja først, og den nekter å handle på skjulte instruksjoner den måtte komme over i tekst. En liten MCP-server i Next.js, med en mock så den kjører rett ut av boksen.
+
+**[voice-redline](https://github.com/Northorium/voice-redline)** *(offentlig)* hjelper deg å skrive kundemeldinger som høres ut som et menneske, ikke en bedrift eller en AI. Du imiterer ekte setninger i stedet for å følge regler, og en liten mekanisk sjekker fanger robot-tegnene (tankestrek, korporat-fraser, for mange emoji) før teksten går ut. Den kommer med en oppdiktet demo-stemme så den kjører rett ut av boksen, og en lærings-loop som skrubber persondata før noe læres.
 
 **[jobbsok-platform](https://github.com/Northorium/jobbsok-platform)** *(offentlig)* er en personlig jobbsøk-plattform. Automatisk feed fra NAV/Arbeidsplassen filtrert på yrkestaksonomi, Kanban for søknadsløpet, og en Claude-drevet søknadsgenerator med harde anti-mal-regler. Next.js 16, TypeScript, og en klikkbar demo på forsiden.
 
